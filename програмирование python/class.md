@@ -2,10 +2,10 @@
 ```
 class fedoro:
 	# self — это сам создаваемый объект
-	
+	# name — то, что мы передаем при создании
     def __init__(self, mame: str):
 
-        self.mame = mame 
+        self.mame = mame # <-- "Приклей" переданное имя к этому объекту навсегда
         
     def get_mame(self):
 
