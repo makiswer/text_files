@@ -1,10 +1,11 @@
 ## синтаксис и пример кода
 ```
 class fedoro:
-
+	# self — это сам создаваемый объект
+	
     def __init__(self, mame: str):
 
-        self.mame = mame
+        self.mame = mame 
         
     def get_mame(self):
 
