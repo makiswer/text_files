@@ -23,6 +23,52 @@ print(app.get_mame)
 ## что такое функции
 это хранилище данных при функции def внутри может взаимодействовать с ними но при выведение return забывает обо всем
 # dwd
-```
+```python
 
+import json
+
+from pathlib import Path
+
+  
+  
+
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+
+DECKS_FILE = BASE_DIR / "data" / "decks.json"
+
+  
+
+with open(DECKS_FILE, "r", encoding="utf-8") as file:
+
+    data = json.load(file)
+
+  
+
+class AnkiCore:
+
+    def __init__(self, decks:dict, user="ананимус", value=0):
+
+            # данные пользователя
+
+            self.user = user
+
+            self.value = value
+
+            # карточки
+
+            self.cards = decks
+
+  
+
+    def get_question(self, num_card,):
+
+        answer = self.cards[num_card]["description"]
+
+        return answer
+
+unku = AnkiCore(decks=data)  
+
+num_card = int(input())
+
+print(unku.get_question(num_card))
 ```
