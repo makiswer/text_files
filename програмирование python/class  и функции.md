@@ -72,3 +72,78 @@ num_card = int(input())
 
 print(unku.get_question(num_card))
 ```
+
+
+```json
+[
+
+  
+
+{
+
+  
+
+    "id": 1,
+
+    "name": "question of the century",
+
+    "description": "denikodem lox or programer master?",
+
+    "answer": "denicodem lox",
+
+    "price": "1_000_000🐖",
+
+    "available": true
+
+  
+
+},
+
+  
+
+{
+
+  
+
+    "id": 2,
+
+    "name": "ORDEN POROSI(1)",
+
+    "description": "DATE OF CREATION OF THE ORDER OF POROSI?",
+
+    "answer": "13.08.23",
+
+    "price": "5_000_000🐖",
+
+    "available": true
+
+  
+
+},
+
+  
+
+{
+
+  
+
+    "id": 3,
+
+    "name": "ORDEN POROSI(2)",
+
+    "description": "name grand master 'ORDEN POROSI' ",
+
+    "answer": "mak-si-wer",
+
+    "price": "10_000_000🐖",
+
+    "available": true
+
+  
+
+}
+
+  
+
+]
+```
