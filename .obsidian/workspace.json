@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ЕГЭ/русс/№ 8.md",
+                "file": "ЕГЭ/инфа/задание №7.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "№ 8"
+              "title": "задание №7"
             }
           }
         ]
@@ -191,8 +194,8 @@
   },
   "active": "c22d31488e1591f3",
   "lastOpenFiles": [
-    "ЕГЭ/инфа/ПРОСТЕЙШИЕ АЛГОРИТМЫ инфа.md",
     "ЕГЭ/русс/№ 8.md",
+    "ЕГЭ/инфа/ПРОСТЕЙШИЕ АЛГОРИТМЫ инфа.md",
     "ЕГЭ/инфа/полезные функции.md",
     "програмирование python/file.json.md",
     "gemeni_ege",
