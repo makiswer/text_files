@@ -5,13 +5,20 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "",
+      "query": "ege",
       "color": {
         "a": 1,
-        "rgb": 14701138
+        "rgb": 5396192
+      }
+    },
+    {
+      "query": "program",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
       }
     }
   ],
