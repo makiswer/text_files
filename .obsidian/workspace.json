@@ -11,17 +11,10 @@
             "id": "c22d31488e1591f3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "познание пк/комплектующие пк.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "комплектующие пк"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -86,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "01ab6f2b4369da87",
@@ -195,8 +187,8 @@
   },
   "active": "c22d31488e1591f3",
   "lastOpenFiles": [
-    "ЕГЭ/русс/прпиставки №10.md",
     "познание пк/комплектующие пк.md",
+    "ЕГЭ/русс/прпиставки №10.md",
     "ЕГЭ/инфа/задание №7.md",
     "ЕГЭ/русс/№ 8.md",
     "ЕГЭ/инфа/ПРОСТЕЙШИЕ АЛГОРИТМЫ инфа.md",
