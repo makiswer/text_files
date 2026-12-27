@@ -11,17 +11,10 @@
             "id": "c22d31488e1591f3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ЕГЭ/инфа/кУМИР.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "кУМИР"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -194,8 +187,10 @@
   },
   "active": "c22d31488e1591f3",
   "lastOpenFiles": [
-    "ЕГЭ/инфа/полезные функции.md",
+    "ЕГЭ/проф/профельная математика.md",
     "ЕГЭ/инфа/информатика.md",
+    "ЕГЭ/инфа/кУМИР.md",
+    "ЕГЭ/инфа/полезные функции.md",
     "ЕГЭ/инфа/шаблоны.md",
     "ЕГЭ/инфа/Без названия.base",
     "ЕГЭ/Без названия.base",
@@ -229,8 +224,6 @@
     "ЕГЭ/проф/для задания №8.md",
     "в/проф.md",
     "в/тригенометрия.md",
-    "ЕГЭ/проф/текстовые задачи.md",
-    "ЕГЭ/инфа/черепаха №6.md",
     "файлы/Pasted image 20261101093124.png",
     "файлы/Pasted image 20261108182441.png",
     "файлы/Pasted image 20261108194040.png",
