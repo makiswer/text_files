@@ -28,17 +28,10 @@
             "id": "2ab8ec88a530ecbc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "програмирование/python/логика и условия.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "логика и условия"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ],
@@ -210,14 +203,14 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "92ca205de3dd6a45",
+  "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
-    "програмирование/python/python_logic_and_conditions.md",
+    "програмирование/python/логика и условия.md",
     "програмирование/python/class  и функции.md",
+    "програмирование/python/python_logic_and_conditions.md",
     "програмирование/python/цыклы.md",
     "програмирование",
     "програмирование/python/типы данных.md",
-    "програмирование/python/логика и условия.md",
     "познание пк/мой пк.md",
     "познание пк/встроенные программы.md",
     "книжки/програмирование/python/книжки по програмированию python.md",
