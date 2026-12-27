@@ -11,10 +11,17 @@
             "id": "c22d31488e1591f3",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "познание пк/комплектующие пк.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "комплектующие пк"
             }
           }
         ]
@@ -79,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "01ab6f2b4369da87",
@@ -187,6 +195,7 @@
   },
   "active": "c22d31488e1591f3",
   "lastOpenFiles": [
+    "ЕГЭ/русс/прпиставки №10.md",
     "познание пк/комплектующие пк.md",
     "ЕГЭ/инфа/задание №7.md",
     "ЕГЭ/русс/№ 8.md",
@@ -197,7 +206,6 @@
     "програмирование python/class  и функции.md",
     "програмирование python/логика и условия.md",
     "програмирование python/типы данных.md",
-    "ЕГЭ/русс/прпиставки №10.md",
     "кники/Элементаlen математика (Будак 2001).pdf",
     "кники/Изучаем Python. Программирование игр, визуализация данных, веб-приложения.pdf",
     "познание пк/встроенные программы.md",
