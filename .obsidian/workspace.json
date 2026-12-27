@@ -11,13 +11,17 @@
             "id": "c22d31488e1591f3",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "ЕГЭ/Без названия.base",
-                "viewName": "представление"
+                "file": "егэ.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-table",
-              "title": "Без названия"
+              "icon": "lucide-file",
+              "title": "егэ"
             }
           }
         ]
@@ -190,9 +194,10 @@
   },
   "active": "c22d31488e1591f3",
   "lastOpenFiles": [
+    "ЕГЭ/Без названия.base",
+    "егэ.md",
     "ЕГЭ/инфа/шаблоны.md",
     "Без названия.md",
-    "ЕГЭ/Без названия.base",
     "познание пк/комплектующие пк.md",
     "ЕГЭ/русс/прпиставки №10.md",
     "ЕГЭ/инфа/задание №7.md",
@@ -225,7 +230,6 @@
     "в/тригенометрия.md",
     "ЕГЭ/проф/текстовые задачи.md",
     "ЕГЭ/инфа/черепаха №6.md",
-    "ЕГЭ/инфа/кУМИР.md",
     "файлы/Pasted image 20261101093124.png",
     "файлы/Pasted image 20261108182441.png",
     "файлы/Pasted image 20261108194040.png",
