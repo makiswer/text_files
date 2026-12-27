@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
@@ -13,10 +13,10 @@
   "nodeSizeMultiplier": 0.797605018057403,
   "lineSizeMultiplier": 1.3032817804602,
   "collapse-forces": false,
-  "centerStrength": 1,
-  "repelStrength": 12.4565366859837,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.7132754626224407,
+  "centerStrength": 0.522890184459524,
+  "repelStrength": 8.87272040064254,
+  "linkStrength": 0.756700247101312,
+  "linkDistance": 179,
+  "scale": 0.7132754626224406,
   "close": false
 }
