@@ -28,10 +28,17 @@
             "id": "2ab8ec88a530ecbc",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "ЕГЭ/инфа/кУМИР.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "кУМИР"
             }
           }
         ],
@@ -205,6 +212,7 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "програмирование/кумир",
     "познание пк/комплектующие пк.md",
     "програмирование/python/типы данных.md",
     "програмирование/python/py.md",
@@ -238,7 +246,6 @@
     "ЕГЭ/инфа/задание №7.md",
     "ЕГЭ/инфа/ПРОСТЕЙШИЕ АЛГОРИТМЫ инфа.md",
     "gemeni_ege",
-    "познание пк/команды виндовс.md",
     "познание пк",
     "Без названия.canvas",
     "кники/Математика абитуриенту-МЦНМО (2018).pdf",
