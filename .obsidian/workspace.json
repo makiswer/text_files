@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ЕГЭ/инфа/задание №7.md",
+                "file": "ege_programming_db.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "задание №7"
+              "title": "ege_programming_db"
             }
           }
         ],
@@ -212,6 +212,8 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "ЕГЭ/инфа/задание №7.md",
+    "ege_programming_db.md",
     "ege_programming_db.json",
     "ЕГЭ_програмирование.zip",
     "ЕГЭ.zip",
@@ -226,7 +228,6 @@
     "програмирование/python/code_artifact.md",
     "code_artifact.md",
     "ЕГЭ/инфа/информатика.md",
-    "ЕГЭ/инфа/задание №7.md",
     "програмирование/python/py.md",
     "програмирование/програмирование.md",
     "познание пк/мой пк.md",
@@ -247,7 +248,6 @@
     "книжки/програмирование/python",
     "книжки/програмирование",
     "ЕГЭ/инфа/Без названия.base",
-    "ЕГЭ/Без названия.base",
     "Без названия.canvas",
     "файлы/Pasted image 20261101093124.png",
     "файлы/Pasted image 20261108182441.png",
