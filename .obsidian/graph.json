@@ -6,17 +6,60 @@
   "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
-  "collapse-display": true,
+  "colorGroups": [
+    {
+      "query": "tag:#moc",
+      "color": {
+        "a": 1,
+        "rgb": 16766720
+      }
+    },
+    {
+      "query": "tag:#инфа",
+      "color": {
+        "a": 1,
+        "rgb": 4429567
+      }
+    },
+    {
+      "query": "tag:#проф",
+      "color": {
+        "a": 1,
+        "rgb": 15749190
+      }
+    },
+    {
+      "query": "tag:#русский",
+      "color": {
+        "a": 1,
+        "rgb": 11432191
+      }
+    },
+    {
+      "query": "tag:#python",
+      "color": {
+        "a": 1,
+        "rgb": 3194225
+      }
+    },
+    {
+      "query": "tag:#кумир",
+      "color": {
+        "a": 1,
+        "rgb": 16750848
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 3,
-  "nodeSizeMultiplier": 0.797605018057403,
-  "lineSizeMultiplier": 1.3032817804602,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.269938650306748,
-  "repelStrength": 5.55746796710652,
-  "linkStrength": 0.619741255390513,
-  "linkDistance": 116,
-  "scale": 0.7132754626224397,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 0.9,
+  "linkDistance": 220,
+  "scale": 0.7132754626224418,
   "close": false
 }
