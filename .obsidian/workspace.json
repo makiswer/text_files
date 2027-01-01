@@ -28,10 +28,17 @@
             "id": "2ab8ec88a530ecbc",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Программирование/Python/функции def и lamdba.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "функции def и lamdba"
             }
           }
         ],
@@ -205,6 +212,7 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Программирование/Python/функции def и lamdba.md",
     "ЕГЭ/Информатика/Шаблоны задач.md",
     "ЕГЭ/Информатика/Черепаха №6.md",
     "ЕГЭ/Информатика/Простейшие алгоритмы инфа.md",
@@ -234,7 +242,6 @@
     "ЕГЭ/Профильная математика/Задание №8 — Выражения.md",
     "ЕГЭ/Профильная математика/Формулы №6, №12 и векторы.md",
     "ЕГЭ/Профильная математика/Векторы №2.md",
-    "ЕГЭ/Профильная математика/Профильная математика — MOC.md",
     "ЕГЭ/Профильная математика",
     "ЕГЭ/Информатика",
     "ЕГЭ",
