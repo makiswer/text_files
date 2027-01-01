@@ -28,17 +28,10 @@
             "id": "2ab8ec88a530ecbc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Программирование/Python/Python — MOC.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Python — MOC"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ],
@@ -212,6 +205,7 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Программирование/Python/Python — MOC.md",
     "Программирование/Программирование — Главная.md",
     "Программирование/Python/функции def и lamdba.md",
     "Программирование/Python/Типы данных Python.md",
@@ -231,7 +225,6 @@
     "Программирование/Кумир/Кумир — MOC.md",
     "Программирование/Кумир",
     "Программирование/Python/Логика и условия Python.md",
-    "Программирование/Python/Python — MOC.md",
     "Программирование/Python",
     "Программирование",
     "ЕГЭ/Русский язык/Русский язык — MOC.md",
