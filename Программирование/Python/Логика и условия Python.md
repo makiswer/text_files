@@ -99,7 +99,7 @@ if "dsd" == "dsd":
 ```
 
 ---
-# match - case
+# оператор match - case
 ```python
 
 match a :  
