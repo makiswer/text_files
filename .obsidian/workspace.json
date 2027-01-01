@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Программирование/Python/функции def и lamdba.md",
+                "file": "Программирование/Python/Работа с JSON.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "функции def и lamdba"
+              "title": "Работа с JSON"
             }
           }
         ],
