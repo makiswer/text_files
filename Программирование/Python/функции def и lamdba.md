@@ -6,8 +6,9 @@
 | PASS   | НЕЧЕГО                  |
 ## ПОСТРОЕНИЕ 
 ``` Python
-def num_min(a, b)
+def num_min(a, b):
 	return a + b
-sum_min_num = num_min(12/)
+sum_min_num = num_min(12, 43)
+print(sum_min_num)
 
 ```
