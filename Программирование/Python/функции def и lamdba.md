@@ -13,3 +13,7 @@ print(sum_min_num)
 
 ```
 # lamdba
+```python
+sum_num = lambda a, b: a + b  
+print(sum_num(4, 6))
+```
