@@ -35,8 +35,7 @@ print(sum_min_num)
 def get_denis():  
     print("denis")
     
-
-
+	AnkiCore.get_denis()
 ```
 # lambda
 ```python
