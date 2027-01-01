@@ -5,13 +5,20 @@
 | ------ | ----------------------- |
 | PASS   | НЕЧЕГО                  |
 ## ПОСТРОЕНИЕ 
+1. 
 ``` Python
 def num_min(a, b):
 	return a + b #небходимо для создания переменных
 sum_min_num = num_min(12, 43)
 print(sum_min_num)
-
 ```
+2. 
+```python
+   def draw_box():
+    for _ in range(5):
+        print('*' * 7)
+```
+
 # lamdba
 ```python
 sum_num = lambda a, b: a + b  
