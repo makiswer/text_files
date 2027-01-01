@@ -25,3 +25,6 @@ print(sum_min_num)
 sum_num = lambda a, b: a + b  
 print(sum_num(4, 6))
 ```
+# имя
+1) не начинается с цифры
+2) 
