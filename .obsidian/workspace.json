@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Программирование/Python/Логика и условия Python.md",
+                "file": "Программирование/Python/функции def и lamdba.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Логика и условия Python"
+              "title": "функции def и lamdba"
             }
           }
         ],
@@ -212,10 +212,10 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Программирование/Python/Логика и условия Python.md",
     "Программирование/Python/функции def и lamdba.md",
     "Программирование/Python/Работа с JSON.md",
     "Программирование/Python/Циклы Python.md",
-    "Программирование/Python/Логика и условия Python.md",
     "Программирование/Python/Python — MOC.md",
     "Программирование/Программирование — Главная.md",
     "Программирование/Python/Типы данных Python.md",

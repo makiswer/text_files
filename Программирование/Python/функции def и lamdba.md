@@ -23,7 +23,10 @@ print(sum_min_num)
     for _ in range(5):
         print('*' * 7)
 ```
-
+3. 
+```
+   
+```
 # lamdba
 ```python
 sum_num = lambda a, b: a + b  
