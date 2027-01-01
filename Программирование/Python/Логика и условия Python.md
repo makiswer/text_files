@@ -99,7 +99,19 @@ if "dsd" == "dsd":
 ```
 
 ---
-# m
+# match - case
+```python
+
+match a :  
+    case 1  :  
+        print()  
+    case 2 :  
+        print()  
+    case _ :  
+        print()
+        
+```
+
 ### Связанные заметки
 - [[Python — MOC]]
 - [[Простейшие алгоритмы инфа]]
