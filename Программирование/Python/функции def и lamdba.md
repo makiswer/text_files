@@ -28,7 +28,16 @@ print(sum_min_num)
    def main() -> str: #указать допустимый тип данных для возрата  
     return "sds"
 ```
+## СТАТИЧНЫЙ МЕТОД
+1. 
+```python
+@staticmethod  
+def get_denis():  
+    print("denis")
+    
 
+
+```
 # lambda
 ```python
 sum_num = lambda a, b: a + b  
