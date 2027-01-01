@@ -28,6 +28,7 @@ print(sum_min_num)
    def main() -> str: #указать допустимый тип данных для возрата  
     return "sds"
 ```
+
 # lambda
 ```python
 sum_num = lambda a, b: a + b  
