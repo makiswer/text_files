@@ -7,6 +7,7 @@
 ## ПОСТРОЕНИЕ 
 ``` Python
 def num_min(a, b)
-	ret
+	return a + b
+sum_min_num = num_min(12/)
 
 ```
