@@ -24,10 +24,11 @@ print(sum_min_num)
         print('*' * 7)
 ```
 3. 
+```python
+   def main() -> str: #указать допустимый тип данных для возрата  
+    return "sds"
 ```
-   
-```
-# lamdba
+# lambda
 ```python
 sum_num = lambda a, b: a + b  
 print(sum_num(4, 6))
