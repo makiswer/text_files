@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Программирование/Python/Типы данных Python.md",
+                "file": "Программирование/Python/Python — MOC.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Типы данных Python"
+              "title": "Python — MOC"
             }
           }
         ],
@@ -212,7 +212,10 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Программирование/Python/функции python.md",
     "Программирование/Python/библия python.md",
+    "Программирование/Python/Классы и функции Python.md",
+    "Программирование/Python/Типы данных Python.md",
     "Pasted image 20270102082737.png",
     "Pasted image 20270102082713.png",
     "Pasted image 20270102082704.png",
@@ -222,8 +225,6 @@
     "Программирование/Python/Циклы Python.md",
     "Программирование/Python/Python — MOC.md",
     "Программирование/Программирование — Главная.md",
-    "Программирование/Python/Типы данных Python.md",
-    "Программирование/Python/Классы и функции Python.md",
     "ЕГЭ/Информатика/Шаблоны задач.md",
     "ЕГЭ/Информатика/Черепаха №6.md",
     "ЕГЭ/Информатика/Простейшие алгоритмы инфа.md",
