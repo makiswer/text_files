@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Программирование/Python/библия python.md",
+                "file": "Программирование/Python/Типы данных Python.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "библия python"
+              "title": "Типы данных Python"
             }
           }
         ],
@@ -212,10 +212,10 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Программирование/Python/библия python.md",
     "Pasted image 20270102082737.png",
     "Pasted image 20270102082713.png",
     "Pasted image 20270102082704.png",
-    "Программирование/Python/библия python.md",
     "Программирование/Python/функции def и lamdba.md",
     "Программирование/Python/Логика и условия Python.md",
     "Программирование/Python/Работа с JSON.md",
@@ -257,7 +257,6 @@
     "файлы/Pasted image 20261108192704.png",
     "файлы/Pasted image 20261108191621.png",
     "файлы/Pasted image 20261108184224.png",
-    "файлы/Pasted image 20261101203726.png",
-    "файлы/Pasted image 20261101110542.png"
+    "файлы/Pasted image 20261101203726.png"
   ]
 }
