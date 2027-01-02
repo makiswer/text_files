@@ -28,10 +28,17 @@
             "id": "2ab8ec88a530ecbc",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Программирование/Python/библия python.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "библия python"
             }
           }
         ],
@@ -205,6 +212,9 @@
   },
   "active": "2ab8ec88a530ecbc",
   "lastOpenFiles": [
+    "Pasted image 20270102082713.png",
+    "Pasted image 20270102082704.png",
+    "Программирование/Python/библия python.md",
     "Программирование/Python/функции def и lamdba.md",
     "Программирование/Python/Логика и условия Python.md",
     "Программирование/Python/Работа с JSON.md",
@@ -233,8 +243,6 @@
     "ЕГЭ/Русский язык",
     "ЕГЭ/Профильная математика/Текстовые задачи №10.md",
     "ЕГЭ/Профильная математика/Задание №8 — Выражения.md",
-    "ЕГЭ/Профильная математика/Формулы №6, №12 и векторы.md",
-    "ЕГЭ/Профильная математика/Векторы №2.md",
     "ЕГЭ/Профильная математика",
     "ЕГЭ/Информатика",
     "ЕГЭ",
@@ -250,7 +258,6 @@
     "файлы/Pasted image 20261108184224.png",
     "файлы/Pasted image 20261101203726.png",
     "файлы/Pasted image 20261101110542.png",
-    "файлы/Pasted image 20261101105225.png",
-    "файлы/Pasted image 20261101104431.png"
+    "файлы/Pasted image 20261101105225.png"
   ]
 }
